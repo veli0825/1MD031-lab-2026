@@ -24,5 +24,5 @@ Your index.html file contains:
     - [x] Street
     - [x] House Number (only allowing numbers in this field)
     - [x] Gender (male, female, do not wish to provide as radio buttons)
-- [ ] A button to place the order
-- [ ] Ensure the website loads when opening http://localhost:5173/
+- [x] A button to place the order
+- [x] Ensure the website loads when opening http://localhost:5173/
