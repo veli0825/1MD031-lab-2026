@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Klassisk burgare",
+    "url": "/img/Hamb1.png",
+    "kCal": 500,
+    "lactose": true,
+    "gluten": true,
+    "egg": true
+  },
+  {
+    "name": "Extra stor burgare",
+    "url": "/img/Hamb4.png",
+    "kCal": 800,
+    "lactose": true,
+    "gluten": true,
+    "egg": true
+  },
+  {
+    "name": "Kycklingburgare",
+    "url": "/img/Hamb3.webp",
+    "kCal": 450,
+    "lactose": true,
+    "gluten": true,
+    "egg": true
+  }
+]

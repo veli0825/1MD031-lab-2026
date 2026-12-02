@@ -5,7 +5,7 @@ body {
 }
 
 p {
-    color: red;
+    color: rgb(97, 10, 10);
 }
 
 h1 {
@@ -13,8 +13,9 @@ h1 {
     font-size: 36pt;
 }
 footer, nav ul {
-    max-width: 40rem;
+    max-width: none;
     margin: 0 auto 0 auto;
+    text-align: left;
 }
 main {
     background-color: white;
@@ -28,7 +29,6 @@ main {
 } */
 
 header {
-    background-image: url("../img/polacks.jpg");
     background-size: cover;
     overflow: hidden;
     width: 100%;
@@ -91,9 +91,6 @@ button:hover {
     cursor: pointer;
 }
 
-section {
-    margin: 16px;
-}
 
 main button {
     margin-top: 16px;

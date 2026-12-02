@@ -1,0 +1,116 @@
+<!DOCTYPE HTML>
+<html lang="sv">
+
+   <head>
+       <title>Burger Order</title>
+       <meta charset="utf-8"/>
+       <link rel="stylesheet" type="text/css" href="/css/style.css">
+   </head>
+   
+<body>
+<header>
+   <h1>Välkommen till Vendis Burgers</h1>
+   <img class="banner" src="/img/bakgrund.jpg" alt="">
+</header>
+<main>
+
+    <section id="burgare">
+   <h2>Val av burgare</h2>
+   <p>Välj burgare från alternativen nedan</p>
+
+   <div class="burgarlista">
+
+<div class="burgare">
+   <h3>Klassisk burgare</h3>
+  <img src="/img/Hamb1.png" alt="Klassisk hamburgare" style="width: 170px;">
+  
+  <p>Innehåll:</p>
+  <ul class="allergener">
+    <li>Laktos</li>
+    <li>Gluten</li>
+    <li>Ägg</li>
+</ul>
+</div>
+
+<div class="burgare">
+  <h3>Extra stor burgare</h3>
+  <img src="/img/Hamb4.png" alt="Extra stor hamburgare" style="width: 170px;">
+  
+  <p>Innehåll:</p>
+  <ul class="allergener">
+    <li>Laktos</li>
+    <li>Gluten</li>
+    <li>Ägg</li>
+</ul>
+</div>
+
+<div class="burgare">
+  <h3>Kyckling burgare</h3>
+  <img src="/img/Hamb3.webp" alt="Kyckling burgare" style="width: 170px;">
+
+  <p>Innehåll:</p>
+  <ul class="allergener">
+    <li>Laktos</li>
+    <li>Gluten</li>
+    <li>Ägg</li>
+
+</ul>
+</section>
+</div>
+</div>
+   <section id="kunduppgifter">
+   <h2>Personliga uppgifter</h2>
+   <p>Nödvändig information från dig som kund</p>
+
+   <p>
+    <label for="namn">Fullständigt namn</label><br>
+    <input type="text" id="namn" name="namn" placeholder="För- och efternamn">
+  </p>
+
+  <p>
+    <label for="epost">E-post</label><br>
+    <input type="email" id="epost" name="epost" placeholder="namn@exempel.se">
+  </p>
+
+  <p>
+    <label for="gata">Gata</label><br>
+    <input type="text" id="gata" name="gata" placeholder="Gatunamn">
+  </p>
+
+  <p>
+    <label for="husnummer">Husnummer</label><br>
+    <input type="number" id="husnummer" name="husnummer" min="1" step="1" placeholder="Nummer, t.ex. 12">
+  </p>
+
+  <p>
+  <label for="betalningsmetod">Betalningsmetod</label><br>
+  <select id="betalningsmetod" name="betalningsmetod">
+    <option selected>Kort</option>
+    <option>Swish</option>
+    <option>PayPal</option>
+    <option>Faktura</option>
+  </select>
+</p>
+
+<div>
+  Kön<br>
+  <label><input type="radio" name="kon" value="man"> Man</label><br>
+  <label><input type="radio" name="kon" value="kvinna"> Kvinna</label><br>
+  <label><input type="radio" name="kon" value="vill-inte-ange" checked> Vill inte ange</label>
+</div>
+   </section>
+<br>
+   <button type="submit">
+      <img src="/img/skicka.png" alt="" width="20">
+      Skicka beställning
+    </button>
+
+</main>
+
+<hr>
+<footer>
+    <p>&copy; 2018 Hypothetical Burgers Inc.</p>
+</footer>  
+</body>
+   
+</html>
